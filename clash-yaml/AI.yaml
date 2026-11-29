@@ -1,11 +1,11 @@
 # NAME: AI
 # REPO: https://github.com/openxbond/rules
 # DOMAIN: 60
-# DOMAIN-SUFFIX: 205
+# DOMAIN-SUFFIX: 204
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 2
 # IP-CIDR6: 0
-# TOTAL: 272
+# TOTAL: 271
 payload:
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,anthropic.com
@@ -181,7 +181,6 @@ payload:
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,metaaiusercontent.com
-  - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,arena.ai

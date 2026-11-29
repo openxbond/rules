@@ -1,11 +1,11 @@
 # NAME: Meta
 # REPO: https://github.com/openxbond/rules
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 557
+# DOMAIN-SUFFIX: 556
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 34
 # IP-CIDR6: 0
-# TOTAL: 594
+# TOTAL: 593
 payload:
   - DOMAIN-SUFFIX,aboutfacebook.com
   - DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -562,7 +562,6 @@ payload:
   - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,metaaivm.com
-  - DOMAIN-SUFFIX,muse.ai
   - IP-CIDR,108.168.176.192/26,no-resolve
   - IP-CIDR,108.168.177.0/27,no-resolve
   - IP-CIDR,108.168.180.96/27,no-resolve

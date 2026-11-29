@@ -41,6 +41,7 @@
     { "id": "HuggingFace", "kind": "atomic", "group": "ai", "featured": false, "sources": ["dlc:huggingface"] },
     { "id": "Civitai", "kind": "atomic", "group": "ai", "featured": false, "sources": ["bm7:Civitai:all"] },
     { "id": "AppleIntelligence", "kind": "atomic", "group": "ai", "featured": false, "sources": ["dlc:apple-intelligence"] },
+    { "id": "MuseAI", "kind": "atomic", "group": "ai", "featured": true, "sources": ["custom:MuseAI"] },
     {
       "id": "AI",
       "kind": "bundle",
@@ -60,7 +61,8 @@
         "include:HuggingFace",
         "include:Civitai",
         "include:AppleIntelligence"
-      ]
+      ],
+      "exclude": ["custom:MuseAI"]
     },
 
     { "id": "Facebook", "kind": "atomic", "group": "commerce", "featured": true, "sources": ["dlc:facebook", "dlc:facebook-dev", "dlc:messenger", "bm7:Facebook:ip"] },
@@ -72,7 +74,8 @@
       "kind": "bundle",
       "group": "commerce",
       "featured": true,
-      "sources": ["dlc:meta", "include:Facebook", "include:Instagram", "include:WhatsApp", "include:Threads", "custom:MetaAds"]
+      "sources": ["dlc:meta", "include:Facebook", "include:Instagram", "include:WhatsApp", "include:Threads", "custom:MetaAds"],
+      "exclude": ["custom:MuseAI"]
     },
     { "id": "TikTok", "kind": "bundle", "group": "commerce", "featured": true, "sources": ["dlc:tiktok", "bm7:TikTok:all", "custom:TikTokExtra"] },
     {

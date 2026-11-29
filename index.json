@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T04:35:36.797Z",
+  "generated_at": "2026-11-29T06:33:51.806Z",
   "upstream": "v2fly/domain-list-community + blackmatrix7/ios_rule_script",
   "categories": [
     {
@@ -628,6 +628,22 @@
       }
     },
     {
+      "id": "MuseAI",
+      "kind": "atomic",
+      "group": "ai",
+      "featured": true,
+      "formats": {
+        "clash": {
+          "path": "clash-yaml/MuseAI.yaml",
+          "sha256": "7b169bb8c31f6091b9585ef43c42b4518d5a41b7f5da155b136c020bdb6e16be"
+        },
+        "singbox": {
+          "path": "singbox/MuseAI.json",
+          "sha256": "642a6ad2e8dfda0ee3b40d9fd9c376871f8a7e561a9aeaa013bce8385b208314"
+        }
+      }
+    },
+    {
       "id": "AI",
       "kind": "bundle",
       "group": "ai",
@@ -635,11 +651,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/AI.yaml",
-          "sha256": "9dc7ce041bc839ee3b73811d1afd8d1d9a43cea96da89cde2e4325755c8185af"
+          "sha256": "6ba86d64d8fdd799c857cc32c4c1f1ea8da3685a95ea2dcc4d9b62bc15a5456f"
         },
         "singbox": {
           "path": "singbox/AI.json",
-          "sha256": "0e6a2c7b7b2bf1b0c59aa43fb5084e94b2905fbfdade249fe80cb9c0f64928ff"
+          "sha256": "454e91d783117678b43a9e276470061898e0d08ad37c02b60a0f7aa31fc517a6"
         }
       }
     },
@@ -715,11 +731,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Meta.yaml",
-          "sha256": "5f99882f02828e6f379904b725f1af1e2e1fc8afab9b1648a01d4ac5b2604109"
+          "sha256": "962c33f31d18356212701d6459ba3acd26fc2e4bd2c63f8ce72e7e9a599dd127"
         },
         "singbox": {
           "path": "singbox/Meta.json",
-          "sha256": "672456b001fb3191a658dfc203b412f12989be56a4158d482f7ce01d78e2974e"
+          "sha256": "667fff109420e7eb70ba02fadc3dcb64522b5380a83424fd8fffae79ab5e1c13"
         }
       }
     },
