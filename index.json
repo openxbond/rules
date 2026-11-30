@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T06:33:51.806Z",
+  "generated_at": "2026-11-30T03:00:28.749Z",
   "upstream": "v2fly/domain-list-community + blackmatrix7/ios_rule_script",
   "categories": [
     {
@@ -2320,6 +2320,38 @@
         "singbox": {
           "path": "singbox/Apple.json",
           "sha256": "93010b7941d900f2c99edc8f869d7500ffaa4653af1db7fecfb8b2bbd530cd92"
+        }
+      }
+    },
+    {
+      "id": "GlobalProxy",
+      "kind": "atomic",
+      "group": "network",
+      "featured": true,
+      "formats": {
+        "clash": {
+          "path": "clash-yaml/GlobalProxy.yaml",
+          "sha256": "8da2c4deaefaa183cc3bafaa38ef91b0351583fe954fe7634c3ccc7ebc6f8bd2"
+        },
+        "singbox": {
+          "path": "singbox/GlobalProxy.json",
+          "sha256": "b9ad37a187409520f5caefa66c62337af41ae7f9eddd59aadc0b583c6e405db9"
+        }
+      }
+    },
+    {
+      "id": "GlobalNews",
+      "kind": "atomic",
+      "group": "media",
+      "featured": true,
+      "formats": {
+        "clash": {
+          "path": "clash-yaml/GlobalNews.yaml",
+          "sha256": "5a264731ad7cceb4ab31cdf588af4121e8b1f9c561ce81ba7cb67b1edbdf8773"
+        },
+        "singbox": {
+          "path": "singbox/GlobalNews.json",
+          "sha256": "a916b7e5aeee0e34bbe94c17b59874eacf774fc46b2f70f35d2e3ece2b62dff3"
         }
       }
     }

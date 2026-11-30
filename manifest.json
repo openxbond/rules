@@ -223,6 +223,22 @@
       "featured": true,
       "sources": ["dlc:apple@!cn", "bm7:AppleProxy:all"],
       "exclude": ["dlc:apple-intelligence", "dlc:apple-tvplus", "dlc:apple@cn"]
+    },
+    {
+      "id": "GlobalProxy",
+      "kind": "atomic",
+      "group": "network",
+      "featured": true,
+      "sources": ["bm7:Proxy:all"],
+      "exclude": ["include:AI", "custom:MuseAI"]
+    },
+    {
+      "id": "GlobalNews",
+      "kind": "atomic",
+      "group": "media",
+      "featured": true,
+      "sources": ["dlc:category-media@!cn", "bm7:USMedia:all", "bm7:UKMedia:all", "bm7:AsianMedia:all"],
+      "exclude": ["dlc:category-media-cn"]
     }
   ]
 }
