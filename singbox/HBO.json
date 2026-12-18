@@ -94,6 +94,11 @@
         "warnermediacdn.com",
         "youboranqs01.com"
       ]
+    },
+    {
+      "process_name": [
+        "com.hbo.hbonow"
+      ]
     }
   ]
 }

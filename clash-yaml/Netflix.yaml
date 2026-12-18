@@ -5,6 +5,7 @@
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 1115
 # IP-CIDR6: 4
+# PROCESS-NAME: 1
 # TOTAL: 1157
 payload:
   - DOMAIN-SUFFIX,fast.com

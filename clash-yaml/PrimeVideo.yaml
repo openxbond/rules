@@ -5,6 +5,7 @@
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 0
 # IP-CIDR6: 0
+# PROCESS-NAME: 1
 # TOTAL: 32
 payload:
   - DOMAIN,d1v5ir2lpwr8os.cloudfront.net

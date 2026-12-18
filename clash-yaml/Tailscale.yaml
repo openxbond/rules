@@ -1,14 +1,25 @@
 # NAME: Tailscale
 # REPO: https://github.com/openxbond/rules
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 1
+# DOMAIN-SUFFIX: 3
 # DOMAIN-KEYWORD: 0
-# IP-CIDR: 2
-# IP-CIDR6: 2
-# TOTAL: 5
+# IP-CIDR: 3
+# IP-CIDR6: 3
+# DST-PORT: 1
+# SRC-PORT: 1
+# PROCESS-NAME: 2
+# TOTAL: 13
 payload:
   - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
+  - DOMAIN-SUFFIX,ts.net
+  - IP-CIDR,100.64.0.0/10
+  - IP-CIDR6,fd7a:115c:a1e0::/48
   - IP-CIDR,192.200.0.0/24
   - IP-CIDR6,2606:b740:49::/48
   - IP-CIDR,199.165.136.0/24
   - IP-CIDR6,2606:b740:1::/48
+  - SRC-PORT,41641
+  - DST-PORT,41641
+  - PROCESS-NAME,tailscaled
+  - PROCESS-NAME,IPNExtension

@@ -1728,6 +1728,13 @@
         "23.40.241.251/32",
         "23.40.242.10/32"
       ]
+    },
+    {
+      "process_name": [
+        "com.cbs.app",
+        "com.hulu.plus",
+        "com.showtime.standalone"
+      ]
     }
   ]
 }

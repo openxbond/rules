@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T03:00:28.749Z",
+  "generated_at": "2026-12-18T08:05:15.721Z",
   "upstream": "v2fly/domain-list-community + blackmatrix7/ios_rule_script",
   "categories": [
     {
@@ -139,11 +139,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/ChinaMedia.yaml",
-          "sha256": "50f68c92e1c0320b44015d29d0f3d81e589d9137dc187c47cc2e08a961a51614"
+          "sha256": "8cbe7409248225db2d159a9d4930dd0f1c23a6b140394dc3b93c82744a547709"
         },
         "singbox": {
           "path": "singbox/ChinaMedia.json",
-          "sha256": "807570554f4e0afc9397671f186fd304d8f85271fa7415f668cf2b020c1001e9"
+          "sha256": "921eb71c98bd3d558c6e503fd528cfd3e179d01263a37f7d0c0f71512b002425"
         }
       }
     },
@@ -171,11 +171,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/BiliBili.yaml",
-          "sha256": "e892fca607254f0b2177a190339eadd9a955fa00e5e11f5fb0fb917667e99a1c"
+          "sha256": "ecbca53f3850150a992f2f259d1e367f4db3603fe6682c5eb6f3ed7cd16107dd"
         },
         "singbox": {
           "path": "singbox/BiliBili.json",
-          "sha256": "7849a3f22ee84e6a20adba889c20b2cd0d8103bd052bbca18657d71b22789509"
+          "sha256": "97b8390d5a61192af30bf7b2fa97b91c1f1a1a968c4b75fc4fbc01f4c830127a"
         }
       }
     },
@@ -395,11 +395,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Tailscale.yaml",
-          "sha256": "45312404337445a2339fe29ccb55d498d9c59a706f13d2a94b2fdbe6a9510a7c"
+          "sha256": "8f8da720cab13ac90237bb466b28921132e339856983279cac4a5223b8d1ca39"
         },
         "singbox": {
           "path": "singbox/Tailscale.json",
-          "sha256": "be69b932a2051a330b0b3eae65afd2b37799e2ef5901a45f7fd9e4cfce2114ef"
+          "sha256": "5a853128c5b3494baa9f1afb85635d5565abe1864767431086ba2d999376b8ce"
         }
       }
     },
@@ -747,11 +747,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/TikTok.yaml",
-          "sha256": "ab39583b58350ace712dfc16700dbe0beb8f9d129f35e725dd0baed950b06d5c"
+          "sha256": "5bbc4c0da30c7370f8f359abee274a4e5f841f4cf3ca9b6f99fca8531ed12f6b"
         },
         "singbox": {
           "path": "singbox/TikTok.json",
-          "sha256": "44e7e2cd878a42040f78f41a409cfbd381e5e717a29b98de53f2c0ecdf731f77"
+          "sha256": "5531b71ac9570717768222dd34e6553f6b57ed76e372e115c0f52f0e89bd466c"
         }
       }
     },
@@ -1179,11 +1179,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Netflix.yaml",
-          "sha256": "ef187b69a7930a1d3c33f3a45841567311092369792bf85c9d416f2bf6f99572"
+          "sha256": "639d35ddde8f14dc31137b0eca2900d46c41674491adf69a1cdb7e7610b5ddcc"
         },
         "singbox": {
           "path": "singbox/Netflix.json",
-          "sha256": "e2d6ab217ad6f31b2cda1808562921c26625555ee9e1f612c78e197b7a479cea"
+          "sha256": "afee5a2c43fed99b5193b7bebac7038ca3e84eaaf0f0e7b0c4e0f30b9b060385"
         }
       }
     },
@@ -1195,11 +1195,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Disney.yaml",
-          "sha256": "2c5cc4479b4e99918423ab9c53a490f5e8829939dc6a87a8cb6086968513742a"
+          "sha256": "6f440f670eb19ee313481f9a3e66eb6794e2bd01bea506ca1baa923961f944e7"
         },
         "singbox": {
           "path": "singbox/Disney.json",
-          "sha256": "5785e766842fd691faf0988ef27f3eef9aa4e2e3a9e3c59fbc63bd8cb67a3e7b"
+          "sha256": "9424c07e1359e6e396f01b71576dcc79ad49ab9a7d9739795f6213f31a8f3977"
         }
       }
     },
@@ -1211,11 +1211,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Spotify.yaml",
-          "sha256": "58e7c57fdd584a4e3ac37bd42bb2e6352a0b2e3adcc5efb08ed2e83a27df45eb"
+          "sha256": "f0a58f3d58d56f1efdfaab7c7e159c4d0279c8d2ff0b42ecc7b8757b10b935d2"
         },
         "singbox": {
           "path": "singbox/Spotify.json",
-          "sha256": "8655bc78b5f101f6bd8708809cb2826a0c79cd855de801c662fd7e5962aae00b"
+          "sha256": "44b41f84decb8be79d75a57e9cadfaf9d74fab163513d6eff7689ad62c98bde2"
         }
       }
     },
@@ -1227,11 +1227,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/HBO.yaml",
-          "sha256": "0272be44562ba8b908d75a6556e3bb41a688123d9a20317bf3e363c40795179f"
+          "sha256": "b5562df2ff34f227adaad1d71cab91b0258cf2473cd238dde9797d5649f63d3e"
         },
         "singbox": {
           "path": "singbox/HBO.json",
-          "sha256": "068fae68eaad529c58e421dae9778d4b12e8e2d156d0c9f5631444b939038424"
+          "sha256": "7893612e8d299dbb4e5cf37dd28a0806e299f2e0c57a934b26d7f48e48c433e5"
         }
       }
     },
@@ -1243,11 +1243,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/PrimeVideo.yaml",
-          "sha256": "301b3be4f4be2c3774d285fc329471c7a6b90af81e6d75e7afbb8d4442a12598"
+          "sha256": "b2e6c7a9171a24e29a2611992cea97501da9b2653fdf52c45a1f2ddca0fac4c4"
         },
         "singbox": {
           "path": "singbox/PrimeVideo.json",
-          "sha256": "9913d2bea9d1c27ea4c1c2fcdb00ee6f7504fc1ed2d14c3e0137cb2a2a0d47a1"
+          "sha256": "9ac47a85443d4caf051aeb98a7f66bd505a610408e3d7bcabf61a1648622f4d5"
         }
       }
     },
@@ -1259,11 +1259,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Hulu.yaml",
-          "sha256": "c45e6c108413baa3a6e8b2f96f2feab921510b10497b13599b4980f25df40070"
+          "sha256": "5e4a90b5f6c8ab3482be8b50eeea6c556f395c9739cb8f8980d3cf61c104e976"
         },
         "singbox": {
           "path": "singbox/Hulu.json",
-          "sha256": "cb52c41949625a2c2b267cae57ddfaeacc0af5424642e435dc1be11dd545753e"
+          "sha256": "e3dd29d6a4d113c524579ee796cd39db3689679967126f9d080e4afc6db09ce6"
         }
       }
     },
@@ -1275,11 +1275,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/AppleTV.yaml",
-          "sha256": "b3d2795a157f6218a951a6bbc858c0605e2b6448f66e46d6f9d5d674951608b5"
+          "sha256": "166259708612d50dd38467dae875f8b0f861924c48b827f5f84f8536efbe33e8"
         },
         "singbox": {
           "path": "singbox/AppleTV.json",
-          "sha256": "18d1982fc4a6c582e77bc0d146886481adc191ab956519510846a37325a6baa2"
+          "sha256": "951bc459b4b1e05110942046185c6647e51ddde5a8637d126a651c74f72b67a6"
         }
       }
     },
@@ -1291,11 +1291,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Twitch.yaml",
-          "sha256": "560847bd774a6a417b8cca2465c133dd671c3ed06454fe34f83b328ebbcb553e"
+          "sha256": "9e400da46e9aeb3a77aa3edaa5bc8c0dd7ea7bf242c7376504ae59bca14a2bad"
         },
         "singbox": {
           "path": "singbox/Twitch.json",
-          "sha256": "8cf7b5850416d54bd04d9b0d40c4a82f25de9c571db81c71bc5b3e49cb9a7531"
+          "sha256": "da1146a3c880611537216be4484a02181e7826bc0bcc5402877e1bfa07eeea0d"
         }
       }
     },
@@ -1371,11 +1371,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Emby.yaml",
-          "sha256": "fc1565cf0b263a381ae16cebc544f9be328bfdc1a0ee455c971800c2c4a563b1"
+          "sha256": "b75d94a2eb251bf7d1c5f41f67150ba4dff0822d91f42d5152ac1feec999ed87"
         },
         "singbox": {
           "path": "singbox/Emby.json",
-          "sha256": "c051c268f144af603513255d4b40760c07977df2af35de8c1ce8b5b9b63adec1"
+          "sha256": "4882c0415638a594ced8d1918e68648bc09405da43cca8552971d26d443abc22"
         }
       }
     },
@@ -1403,11 +1403,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/GlobalMedia.yaml",
-          "sha256": "5937400e64127ffb65b8b5cd25aecf6a73bbe6aa53aa9816f3a80144e364a7e2"
+          "sha256": "66576aca6385a47d8fd24c9906038caae032eafcc5aade5ed1b3e181642505e2"
         },
         "singbox": {
           "path": "singbox/GlobalMedia.json",
-          "sha256": "52dc747645ee80456f889082aa3fe4209c58ace74bb6d3936fff66542c8eb6c9"
+          "sha256": "1eb3a8157ae987ff34e09ae7facd781a15c4d9812509a922fa53ade0ab6027ac"
         }
       }
     },
@@ -1483,11 +1483,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/BiliBiliIntl.yaml",
-          "sha256": "0bab4074a4cd9f72f7b55e672c1a180563a0580b1d5ea90324e40ca384768a4e"
+          "sha256": "1a79045fa2c4da69cfebb472546ebda4ab10e9abce6a5761debea6e202e438c1"
         },
         "singbox": {
           "path": "singbox/BiliBiliIntl.json",
-          "sha256": "43559281bcebd1615ecdc233cf6fb1e89d2947cf05e88c6429209cc8648a4edc"
+          "sha256": "d3a5e3be97f86c0332fed1f7e36622d22ccbe982337b7d48fc37d468f2024e4b"
         }
       }
     },
@@ -1531,11 +1531,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/ACG.yaml",
-          "sha256": "49bc08bba401b54a4560221191dc060fc8bb77f69157546d321636ded69b48ce"
+          "sha256": "e655f1cb95b94e4f3ce65a0d649a0c135afbec940bf5e671a400f2039143dddf"
         },
         "singbox": {
           "path": "singbox/ACG.json",
-          "sha256": "3ed885171de25b30099f02fce481e3ef0615154791ccc518050305fd5be25f85"
+          "sha256": "bf7674f76b339540b611a954bc272cd53a927c04bed5af895fd9db0ac607a70f"
         }
       }
     },
@@ -1723,11 +1723,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Telegram.yaml",
-          "sha256": "9e6a63823463533522ad1573a2d61ca562f5f4266dd20bf76f5de150260ced6f"
+          "sha256": "908e37e903dc52b688d13d374db8114172e5c8963c21eb053750f74e48d12e53"
         },
         "singbox": {
           "path": "singbox/Telegram.json",
-          "sha256": "35ef6b48b91f25e91bcfb7af9635b1ed59ba6d2bb5781c9bf750caae3da2fd1c"
+          "sha256": "4c1350c88a13ca15922b205767c5ac9ca4f555e0095c245c7bc3e6de950da759"
         }
       }
     },
@@ -2091,11 +2091,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/MEGA.yaml",
-          "sha256": "bece7affdc7d17ecdb2c6b160ed03d14d51910fd8d914bdc7cdee5c5b967713f"
+          "sha256": "89a1bcea961935b2e526acdfffcb72a575bd607867e1ab45677d9cc24919c47b"
         },
         "singbox": {
           "path": "singbox/MEGA.json",
-          "sha256": "294bec8495cc2ab5c75a5476a119c68d918d7742491e96c4adb42ef7b64dba88"
+          "sha256": "109268b5b16859598eaaa7e737c1d59a1870c5d5ce696165ff71ce2655fca86b"
         }
       }
     },
@@ -2139,11 +2139,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Google.yaml",
-          "sha256": "d8fa2f562bad2b27a834b576fd495ade8e175b7cc615de7ca0f6267f78398286"
+          "sha256": "0c3f3aa5133b980943f13d8efb779283a6f04a642627459053bde9f58ba57831"
         },
         "singbox": {
           "path": "singbox/Google.json",
-          "sha256": "ea950a285557a47271a8ff2e3119a1af7dc6510451167572d4220350611d31ce"
+          "sha256": "6d7db39f1c2d4f70682bc7525f1add6776965d314c00c562ddc4c1e1c8e7b919"
         }
       }
     },
@@ -2155,11 +2155,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/GoogleDrive.yaml",
-          "sha256": "0e074b162631b5f72a5492d5ae7612107bb5cd8ba3c85971c83fb60b5bb5625d"
+          "sha256": "61aa8bb0cdb1fe81e1a732adf3780afbae6edc0dc600af441ddacc341afe31c9"
         },
         "singbox": {
           "path": "singbox/GoogleDrive.json",
-          "sha256": "edccc60c3e96dc8e8a669283567b6b952f774c609da003d8cb06789468bb4684"
+          "sha256": "a7deb1db1855868b06def4437b962a181d8e9c95b67ef04635003d5d48091284"
         }
       }
     },
@@ -2251,11 +2251,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/OneDrive.yaml",
-          "sha256": "1bb168528b8a1ebd383caf39d07b99f4a39c82e9ca15fa56402ad3182feff7e2"
+          "sha256": "f9cab872b642cdf95b2a1e36a1d695b69e9d598300ca69ae10eacd8135e6908e"
         },
         "singbox": {
           "path": "singbox/OneDrive.json",
-          "sha256": "b79ee12fe6279aa68541558cc596cacb519225b6284b9a9fa981ef6f178ffe9f"
+          "sha256": "778ea06e76c1f7101bbece8a119b38faf952dd4a6920d7656750cfab667a2e91"
         }
       }
     },
@@ -2315,11 +2315,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/Apple.yaml",
-          "sha256": "c145fea211b18c43a32c7cc88ddc515bcdfefcbb2e38cc8b836011d112a1b2b6"
+          "sha256": "8de107730285d241a3d43dcf58d332aaae8975b545752aa8b3b7b1b2933ee1cb"
         },
         "singbox": {
           "path": "singbox/Apple.json",
-          "sha256": "93010b7941d900f2c99edc8f869d7500ffaa4653af1db7fecfb8b2bbd530cd92"
+          "sha256": "96c26311eb1943d464e840e8e742ee3a74904f4e263209f134ac8644c21f39da"
         }
       }
     },
@@ -2347,11 +2347,11 @@
       "formats": {
         "clash": {
           "path": "clash-yaml/GlobalNews.yaml",
-          "sha256": "5a264731ad7cceb4ab31cdf588af4121e8b1f9c561ce81ba7cb67b1edbdf8773"
+          "sha256": "47af90cae23e9c79aac6eb2d20cda35a814380af46f801f74143b107eb783a81"
         },
         "singbox": {
           "path": "singbox/GlobalNews.json",
-          "sha256": "a916b7e5aeee0e34bbe94c17b59874eacf774fc46b2f70f35d2e3ece2b62dff3"
+          "sha256": "1b97dc126102f7ddbeb4e2b4ead73abbad270d10654e9f34c30fbef093bf739f"
         }
       }
     }

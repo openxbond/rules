@@ -89,6 +89,11 @@
         "wikawika.xyz",
         "diwodiwo.xyz"
       ]
+    },
+    {
+      "process_name": [
+        "com.bstar.intl"
+      ]
     }
   ]
 }

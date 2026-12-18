@@ -81,6 +81,11 @@
         "musical.ly",
         "tiktok"
       ]
+    },
+    {
+      "process_name": [
+        "com.zhiliaoapp.musically"
+      ]
     }
   ]
 }

@@ -5,6 +5,7 @@
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 1
+# PROCESS-NAME: 1
 # TOTAL: 50
 payload:
   - DOMAIN-SUFFIX,ext-twitch.tv

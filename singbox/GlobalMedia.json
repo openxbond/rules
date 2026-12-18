@@ -1779,6 +1779,13 @@
         "99.81.97.56/32",
         "2620:100:3000::/40"
       ]
+    },
+    {
+      "process_name": [
+        "com.viu.pad",
+        "com.viu.phone",
+        "com.vuclip.viu"
+      ]
     }
   ]
 }

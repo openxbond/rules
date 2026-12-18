@@ -5,6 +5,7 @@
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 3
 # IP-CIDR6: 7
+# PROCESS-NAME: 1
 # TOTAL: 14
 payload:
   - DOMAIN-SUFFIX,mega.co.nz

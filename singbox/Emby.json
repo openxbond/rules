@@ -63,6 +63,11 @@
         "jmsooo",
         "odysseyplus"
       ]
+    },
+    {
+      "process_name": [
+        "com.mb.android"
+      ]
     }
   ]
 }

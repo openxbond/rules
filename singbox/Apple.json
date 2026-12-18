@@ -1407,6 +1407,11 @@
         "blobstore.apple.com",
         "digicert.com"
       ]
+    },
+    {
+      "process_name": [
+        "LookupViewService"
+      ]
     }
   ]
 }

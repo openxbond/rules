@@ -252,6 +252,12 @@
         "execute-api.us-east-1.amazonaws.com",
         "js-agent.newrelic.com"
       ]
+    },
+    {
+      "process_name": [
+        "com.disney.datg.videoplatforms.android.abc",
+        "com.disney.disneyplus"
+      ]
     }
   ]
 }

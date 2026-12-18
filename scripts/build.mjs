@@ -290,9 +290,14 @@ function writeList(id, lines) {
 }
 
 function writeYaml(id, lines) {
-  const counts = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6"]
-    .map((prefix) => `# ${prefix}: ${countPrefix(lines, prefix)}`)
-    .join("\n");
+  const baseCounts = ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6"].map(
+    (prefix) => `# ${prefix}: ${countPrefix(lines, prefix)}`,
+  );
+  const extraCounts = ["DST-PORT", "SRC-PORT", "PROCESS-NAME"]
+    .map((prefix) => [prefix, countPrefix(lines, prefix)])
+    .filter(([, count]) => count > 0)
+    .map(([prefix, count]) => `# ${prefix}: ${count}`);
+  const counts = [...baseCounts, ...extraCounts].join("\n");
   const header = [
     `# NAME: ${id}`,
     "# REPO: https://github.com/openxbond/rules",
@@ -304,8 +309,24 @@ function writeYaml(id, lines) {
   writeFileSync(join(yamlDir, `${id}.yaml`), `${header}payload:\n${body}\n`);
 }
 
+function parsePort(value, type, id) {
+  const port = Number(value);
+  if (!/^\d+$/.test(value) || !Number.isInteger(port) || port < 1 || port > 65535) {
+    throw new Error(`Invalid ${type} value "${value}" in "${id}"`);
+  }
+  return port;
+}
+
 function writeSingBox(id, lines) {
-  const groups = { domain: [], domain_suffix: [], domain_keyword: [], ip_cidr: [] };
+  const groups = {
+    domain: [],
+    domain_suffix: [],
+    domain_keyword: [],
+    ip_cidr: [],
+    port: [],
+    source_port: [],
+    process_name: [],
+  };
   for (const line of lines) {
     const [type, value] = line.split(",");
     if (type === "DOMAIN") groups.domain.push(value);
@@ -313,6 +334,12 @@ function writeSingBox(id, lines) {
     else if (type === "DOMAIN-KEYWORD") groups.domain_keyword.push(value);
     else if (type === "IP-CIDR" || type === "IP-CIDR6" || type === "SRC-IP-CIDR") {
       groups.ip_cidr.push(value);
+    } else if (type === "DST-PORT") {
+      groups.port.push(parsePort(value, type, id));
+    } else if (type === "SRC-PORT") {
+      groups.source_port.push(parsePort(value, type, id));
+    } else if (type === "PROCESS-NAME") {
+      groups.process_name.push(value);
     }
   }
   const rules = Object.entries(groups)
